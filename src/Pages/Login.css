@@ -1,0 +1,104 @@
+/* Page Background */
+.login-page {
+  background: linear-gradient(135deg, #fff9e6, #ffeaa7);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Login Card */
+.login-container {
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+  padding: 40px 35px;
+  width: 360px;
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.login-container:hover {
+  transform: translateY(-3px);
+}
+
+.login-container h2 {
+  text-align: center;
+  color: #ff9900;
+  margin-bottom: 10px;
+}
+
+.login-container p {
+  text-align: center;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* Form Fields */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-form label {
+  font-weight: 600;
+  color: #444;
+}
+
+.login-form input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.login-form input:focus {
+  border-color: #ff9900;
+  outline: none;
+}
+
+/* Button */
+.login-btn {
+  background: linear-gradient(135deg, #ffb400, #ff9900);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.login-btn:hover {
+  background: linear-gradient(135deg, #ffa600, #ff7b00);
+  transform: translateY(-2px);
+}
+
+/* Extra Text */
+.extra-text {
+  text-align: center;
+  margin-top: 15px;
+  color: #555;
+}
+
+.signup-link {
+  color: #ff9900;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.login-footer {
+  text-align: center;
+  margin-top: 30px;
+  color: #666;
+  font-size: 0.9rem;
+}
